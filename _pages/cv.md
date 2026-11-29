@@ -1,12 +1,15 @@
 ---
-layout: cv
-permalink: assets/pdf/resume_nov_2026.pdf
+layout: page
+permalink: /resume/
 title: Resume
 nav: true
 nav_order: 3
-#cv_pdf: /assets/pdf/resume_nov_2026.pdf # you can also use external links here
-#cv_format: rendercv # options: rendercv, jsonresume
-#description: Resume last updated September 2026
-#toc:
-#  sidebar: left
 ---
+
+<iframe
+  src="{{ '/assets/pdf/resume_nov_2026.pdf' | relative_url }}"
+  title="Resume"
+  style="width: 100%; height: 85vh; border: none;">
+</iframe>
+
+<p><a href="{{ '/assets/pdf/resume_nov_2026.pdf' | relative_url }}" target="_blank" rel="noopener">Open or download the PDF in a new tab</a></p>
